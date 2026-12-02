@@ -40,3 +40,10 @@ R4 1 3 9k
 V1 1 0 12
 V2 3 0 6
 .end
+
+
+
+PSPICE is a circuit analysis tool used to simulate electrical circuits and extract key parameters like voltages and currents. 
+Circuit information can be entered either by typing a text-based Net-List or by designing a visual schematic that is automatically converted into a Net-List. 
+Understanding how to write a Net-List is essential for fully utilizing schematic-based simulations.
+The next section contains the output control statements, and the file is always closed with a .END statement.
