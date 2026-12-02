@@ -1,0 +1,18 @@
+t = 0:0.01:2;
+f = 2;
+A = 3;
+x = A * sin(2 * pi * f * t);
+plot(t, x);
+xlabel("time");
+ylabel("freq");
+
+
+
+R = 10;
+I = 0:0.1:5;
+V = R * I;
+plot(I, V);
+xlabel('Current (A)');
+ylabel('Voltage (V)');
+title('V-I Characteristics of Resistor');
+grid on;
