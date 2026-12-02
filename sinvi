@@ -16,3 +16,10 @@ xlabel('Current (A)');
 ylabel('Voltage (V)');
 title('V-I Characteristics of Resistor');
 grid on;
+
+
+MATLAB (Matrix Laboratory) is a high-level programming environment widely used in engineering for numerical computation, visualization, and simulation.
+It offers powerful tools for matrix and vector operations, which form the foundation of circuit analysis techniques such as nodal and mesh analysis. 
+The environment primarily operates through the Command Window, Workspace, and .m script files. Using MATLAB, core electrical laws—including Ohm's Law, KVL, and KCL—can be 
+represented and implemented in matrix form. Unknown circuit variables are efficiently computed by solving systems of linear equations expressed as Ax = b. Additionally, built-in plotting 
+functions make it easy to visualize voltage–current (V–I) relationships of circuit elements.
